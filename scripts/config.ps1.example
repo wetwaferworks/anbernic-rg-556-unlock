@@ -1,5 +1,6 @@
-# config.ps1 — copy to config.ps1 and edit.
-# Loaded by shared-checks.ps1. Never commit a config that points at real device dumps you want private.
+# config.ps1.example - copy to config.ps1 and edit.
+# Loaded by shared-checks.ps1 and easy-mode.ps1.
+# Never commit a config that points at real device dumps you want private.
 
 # Workspace where clean/, relock/, and logs/ are created
 $WorkRoot = 'C:\RG556-Unlock'
@@ -17,3 +18,6 @@ $MiscdataPath = 'C:\RG556-Backup\pass2\miscdata.bin'
 # Optional: if set to a 64-char lowercase hex string, script 1/3 will require that SHA-256.
 # Leave empty to check size + lock-record shape only.
 $MiscdataSha = ''
+
+# Private backup folder for easy-mode two-pass dumps (NEVER publish)
+$BackupRoot = 'C:\RG556-Backup'

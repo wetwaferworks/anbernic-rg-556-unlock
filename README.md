@@ -1,4 +1,4 @@
-# Anbernic RG556 bootloader unlock
+﻿# Anbernic RG556 bootloader unlock
 
 Step-by-step documentation and helper scripts for unlocking the bootloader on an **Anbernic RG556** (Unisoc T820 / ums9620) from a Windows PC.
 
@@ -7,6 +7,20 @@ This repository does **not** ship unlock binaries. You download the public unloc
 **Tested on:** Anbernic RG556, stock firmware **V1.16** (Android 13), unlocked successfully on **2026-12-09** (about 8:09 PM America/New_York). After unlock: `ro.boot.flash.locked=0`, `ro.boot.verifiedbootstate=orange`.
 
 ---
+
+## Recommended: Easy mode
+
+If you want a single guided wizard (plain-English prompts, backup gate, type UNLOCK before any write, resume after a USB drop):
+
+1. Finish driver install + kit download/hash steps in [docs/01](docs/01-prepare-pc-and-drivers.md) and [docs/02](docs/02-download-and-verify-the-kit.md).
+2. Copy scripts/config.ps1.example to scripts/config.ps1 and set your paths.
+3. Run [scripts/easy-mode.bat](scripts/easy-mode.bat) or see [docs/scripts/easy-mode.md](docs/scripts/easy-mode.md).
+
+Dry run (no device):
+
+    powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\easy-mode.ps1 -DryRun -SkipPrompts
+
+The numbered manuals below remain the complete reference and the path to use if you prefer full hand control.
 
 ## Who this is for
 
@@ -100,3 +114,4 @@ Documentation and helper scripts in this repository are **MIT**, copyright **Wet
 ## Credits
 
 Unlock methods and documentation by **Jaydee Wetwork**, **Cortana**, **Grok Bot**, and **SpaceXAI**, building on work by **TheGammaSqueeze**, **TomKing062**, the CVE-2022-38694 researchers (including NCC Group), **Ilya Kurdyukov** (`spreadtrum_flash`), and the FixOTA / GammaOS Next community. See [CREDITS.md](CREDITS.md) for the full list.
+

@@ -1,9 +1,12 @@
-# Helper scripts
+﻿# Helper scripts
 
 Optional PowerShell helpers that stage the kit, run the unlock, re-lock via miscdata, and check lock state.
 
 You can do every step by hand using the numbered guides under `docs/`. These scripts add hash guards and clearer prompts.
 
+## Easy mode
+
+Recommended guided path: easy-mode.ps1 / easy-mode.bat. See docs/scripts/easy-mode.md.
 ## Setup
 
 1. Copy `config.ps1.example` to `config.ps1`.
@@ -44,3 +47,4 @@ Scripts 2 and 3 refuse to talk to the device until you pass `-Confirmed`. Always
 ## Credits
 
 Unlock methods and documentation by **Jaydee Wetwork**, **Cortana**, **Grok Bot**, and **SpaceXAI**, building on work by **TheGammaSqueeze**, **TomKing062**, the CVE-2022-38694 researchers (including NCC Group), **Ilya Kurdyukov** (`spreadtrum_flash`), and the FixOTA / GammaOS Next community. See [CREDITS.md](../CREDITS.md) for the full list.
+
