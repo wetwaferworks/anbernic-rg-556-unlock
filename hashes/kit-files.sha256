@@ -1,0 +1,37 @@
+# SHA-256 of public unlock-kit files
+# Source release: https://github.com/TheGammaSqueeze/Bootloader_Unlock_Anbernic_T820/releases/tag/release
+# Zip: Bootloader_Unlock_Anbernic_T820.zip
+# Zip SHA-256: 9a9030bd0930a176d53880c823d90a98765cf15cc88e9b831de2f4da1e17ec92
+#
+# These hashes are for PUBLIC kit files only. They are not device backups.
+# Verify after you extract the zip. Do not skip this step.
+
+0124a60d2a9590cf82d9cd320cb891a3a51c48209581a3c09076bdeadb08700d  spd_dump.exe
+2ea32417ee9d81751d936d318b1147c1ba5066bfdba84bfad1136254a4f33c20  Channel9.dll
+a22242fd44ee4c9139168b92e3d3cb963a1ab21730ae599b5468c29d40b5228e  custom_exec_no_verify_65012f48.bin
+e756cd06a373a029f45862c4f0f9a3b9d5bdfedfa0958e3f0aa131aeac8fdae8  fdl1-boot.bin
+eee2924d01d9e20256b4482958355c645079c6725095033d536772bdb3c12c0e  fdl2-cboot.bin
+f3f2fcfa3a18905f61a77436023d977a3ed0391c4c68fb8e4ca29c20a498e14e  sml_a.bin
+a465bfb2785dadf652504cd04f193e1f955bdca1d0335282048ee4e0f8d3fadc  teecfg_a.bin
+b74f31ddd275ef2fadf9d918d5348c23d99591aa133673c1018b6c64f25f0807  trustos_a.bin
+d7197676a53d33a2875db68d1efcb10bba112acc26283c044f9acddbfb4b8704  unlock.bat
+
+# Stock download loaders (from the RG_556_STOCK_DTBO package / same bytes as Anbernic 1.11 PAC loaders)
+# Used for READ-ONLY backup and for Level-1 miscdata restore. Not the unlock loaders.
+ff085040355358e91b654a6f06d65090a34cd6c062fe7a5d568e5b3a521413dd  fdl1-dl.bin
+f028e89de3c0045dbd737667b71616e60c935858ae2dca17091c5b473f79a1d5  fdl2-dl.bin
+
+# Sizes (bytes) for a quick check before hashing:
+# spd_dump.exe 44544
+# Channel9.dll 252928
+# custom_exec_no_verify_65012f48.bin 96
+# fdl1-boot.bin 55816
+# fdl2-cboot.bin 1078984
+# sml_a.bin 142216
+# teecfg_a.bin 124568
+# trustos_a.bin 5035672
+# unlock.bat 182
+# fdl1-dl.bin 54168
+# fdl2-dl.bin 1091576
+#
+# DANGER: do NOT use a 1440-byte generic unlock.bat (different hash). That variant erases splloader.

@@ -1,0 +1,21 @@
+# Local workspace (never commit device data)
+work/
+*.bin
+*.img
+*.pac
+*.zip
+*.7z
+*.exe
+*.dll
+*.sys
+*.cat
+*.inf
+!docs/**
+logs/
+backup/
+pass1/
+pass2/
+miscdata*
+*.tmp
+.DS_Store
+Thumbs.db

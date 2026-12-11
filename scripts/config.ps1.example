@@ -1,0 +1,19 @@
+# config.ps1 — copy to config.ps1 and edit.
+# Loaded by shared-checks.ps1. Never commit a config that points at real device dumps you want private.
+
+# Workspace where clean/, relock/, and logs/ are created
+$WorkRoot = 'C:\RG556-Unlock'
+
+# Extracted TheGammaSqueeze unlock kit folder (contains spd_dump.exe, fdl*-boot.bin, unlock.bat, ...)
+$UnlockSrc = 'C:\RG556-Unlock\kit\Bootloader_Unlock_Anbernic_T820'
+
+# Folder that contains stock fdl1-dl.bin / fdl2-dl.bin (from RG_556_STOCK_DTBO extract)
+$StockSrc = 'C:\RG556-Unlock\kit\RG_556_STOCK_DTBO\RG_556_STOCK_DTBO'
+
+# YOUR pre-unlock miscdata dump (1 MiB). Required only for script 3 (re-lock).
+# Keep this file private. Do not publish its hash.
+$MiscdataPath = 'C:\RG556-Backup\pass2\miscdata.bin'
+
+# Optional: if set to a 64-char lowercase hex string, script 1/3 will require that SHA-256.
+# Leave empty to check size + lock-record shape only.
+$MiscdataSha = ''
